@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f4f6f8;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.controls {
+  margin-bottom: 20px;
+}
+
+.controls input {
+  padding: 8px;
+  width: 160px;
+}
+
+.controls button {
+  padding: 8px 12px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+#hotel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.floor {
+  display: flex;
+  align-items: center;
+}
+
+.floor-label {
+  width: 80px;
+  font-weight: bold;
+}
+
+.rooms {
+  display: flex;
+  gap: 5px;
+}
+
+.room {
+  width: 45px;
+  height: 45px;
+  line-height: 45px;
+  border-radius: 6px;
+  background: #4CAF50;
+  color: white;
+  font-size: 12px;
+}
+
+.room.booked {
+  background: #e53935;
+}
